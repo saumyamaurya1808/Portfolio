@@ -3,17 +3,23 @@ import ProjectCard from "../components/ProjectCard";
 function Projects() {
   const projects = [
     {
-      title: "Digital Examination Management System",
-      desc: "A comprehensive platform for conducting and managing online examinations with secure authentication and result management.",
-      tech: ["React", "Node.js", "MongoDB", "Express"],
-      link: "https://github.com/saumyamaurya1808/Digital-Examination-System.git",
-    },
-    {
-      title: "Restaurant Management System",
-      desc: "A modern restaurant management solution for handling orders, menu, inventory, and customer experience efficiently.",
-      tech: ["React", "Node.js", "MongoDB", "Express"],
-      link: "https://resturant-delivery-theta.vercel.app/",
-    },
+  title: "Digital Examination Management System",
+  desc: "A full-stack MERN application for conducting secure online examinations with role-based authentication, exam management, and automated result generation.",
+  tech: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Socket.io"],
+  link: "https://github.com/saumyamaurya1808/Digital-Examination-System.git",
+},
+{
+  title: "Restaurant Website",
+  desc: "A full-stack MERN restaurant application featuring an interactive menu, online food ordering, responsive UI, and seamless customer experience.",
+  tech: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+  link: "https://resturant-delivery-theta.vercel.app/",
+},
+{
+  title: "Job Portal",
+  desc: "A full-stack MERN job portal with JWT authentication, role-based access, job posting, company management, profile management, and job application tracking.",
+  tech: ["React", "Redux Toolkit", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
+  link: "https://github.com/saumyamaurya1808/Job-Portal-",
+},
   ];
 
   return (
